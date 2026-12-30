@@ -1,6 +1,7 @@
 # Security Baseline for Production PHP Portals / Línea Base de Seguridad para Portales PHP
 
 **Author / Autor:** Melchor Armando Morales García  
+---
 **Context / Contexto:** Full-stack web applications and database-backed portals / Aplicaciones web *full-stack* y portales con base de datos  
 **Focus / Enfoque:** SQLi prevention, XSS escaping, and secret isolation / Prevención de SQLi, escape XSS y aislamiento de secretos
 
