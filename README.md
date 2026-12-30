@@ -22,3 +22,19 @@ flowchart LR
     P --> C[config/database.php]
     C --> E[.env Variables]
     C --> DB[(MySQL 8.0 / PDO)]
+```
+**Componentes incluidos / Included Components**
+
+**English**
+| Component | Technology | Purpose | File |
+| :--- | :--- | :--- | :--- |
+| **Database Layer** | PHP PDO | Secure connection with `prepared statements` and error handling | `config/database.php` |
+| **Web Entrypoint** | PHP 8.2 + Bootstrap 5 | Responsive portal with XSS escaping (`htmlspecialchars`) | `public/index.php` |
+| **Environment Template** | `.env` | Credentials and environment mode template | `.env.example` |
+
+**Español**
+| Componente | Tecnología | Propósito | Archivo |
+| :--- | :--- | :--- | :--- |
+| **Database Layer** | PHP PDO | Conexión segura con `prepared statements` y manejo de errores | `config/database.php` |
+| **Web Entrypoint** | PHP 8.2 + Bootstrap 5 | Portal responsivo con escapado XSS (`htmlspecialchars`) | `public/index.php` |
+| **Environment Template** | `.env` | Plantilla de credenciales y modo de entorno | `.env.example` |
