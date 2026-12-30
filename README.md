@@ -38,3 +38,17 @@ flowchart LR
 | **Database Layer** | PHP PDO | Conexión segura con `prepared statements` y manejo de errores | `config/database.php` |
 | **Web Entrypoint** | PHP 8.2 + Bootstrap 5 | Portal responsivo con escapado XSS (`htmlspecialchars`) | `public/index.php` |
 | **Environment Template** | `.env` | Plantilla de credenciales y modo de entorno | `.env.example` |
+
+---
+   
+How to quickly test it locally
+    
+    1) Load database/schema.sql into your MariaDB or MySQL.
+    2) Copy .env.example to .env with your local credentials.
+    3) Run php -S localhost:8000 -t public and open
+
+Cómo probarlo rápido en local
+
+    1) Carga database/schema.sql en tu MariaDB o MySQL.
+    2) Copia .env.example a .env con tus credenciales locales.
+    3) Ejecuta php -S localhost:8000 -t public y abre `
