@@ -1,6 +1,8 @@
 # Web Root Isolation and Production Deployment / Aislamiento de Web Root y Despliegue en Producción
 
 **Author / Autor:** Melchor Armando Morales García  
+---
+
 **Context / Contexto:** Apache/Nginx hosting and maintainable PHP structure / Hosting Apache/Nginx y estructura mantenible en PHP  
 **Focus / Enfoque:** Document root hardening and repeatable releases / Endurecimiento del *document root* y despliegues repetibles
 
